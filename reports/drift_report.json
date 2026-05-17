@@ -1,0 +1,91 @@
+{
+  "overall_status": "drift",
+  "reference_rows": 3500,
+  "current_rows": 500,
+  "features": [
+    {
+      "feature": "amount",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.0307,
+      "status": "stable"
+    },
+    {
+      "feature": "account_age_days",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.0215,
+      "status": "stable"
+    },
+    {
+      "feature": "prior_transactions_24h",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.0101,
+      "status": "stable"
+    },
+    {
+      "feature": "prior_declines_24h",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "avg_amount_30d",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.011,
+      "status": "stable"
+    },
+    {
+      "feature": "num_cards_last_30d",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.0035,
+      "status": "stable"
+    },
+    {
+      "feature": "ip_risk_score",
+      "type": "numeric",
+      "metric": "psi",
+      "value": 0.3667,
+      "status": "drift"
+    },
+    {
+      "feature": "merchant_category",
+      "type": "categorical",
+      "metric": "distribution_shift",
+      "value": 0.0411,
+      "status": "stable"
+    },
+    {
+      "feature": "merchant_country",
+      "type": "categorical",
+      "metric": "distribution_shift",
+      "value": 0.0746,
+      "status": "stable"
+    },
+    {
+      "feature": "customer_country",
+      "type": "categorical",
+      "metric": "distribution_shift",
+      "value": 0.0423,
+      "status": "stable"
+    },
+    {
+      "feature": "device_type",
+      "type": "categorical",
+      "metric": "distribution_shift",
+      "value": 0.0126,
+      "status": "stable"
+    },
+    {
+      "feature": "payment_method",
+      "type": "categorical",
+      "metric": "distribution_shift",
+      "value": 0.0089,
+      "status": "stable"
+    }
+  ]
+}

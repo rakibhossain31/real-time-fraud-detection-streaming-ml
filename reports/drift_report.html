@@ -1,0 +1,12 @@
+<html><body><h1>Fraud Drift Report</h1><p><b>Overall status:</b> drift</p><table border='1'><tr><th>Feature</th><th>Type</th><th>Metric</th><th>Value</th><th>Status</th></tr><tr><td>amount</td><td>numeric</td><td>psi</td><td>0.0307</td><td>stable</td></tr>
+<tr><td>account_age_days</td><td>numeric</td><td>psi</td><td>0.0215</td><td>stable</td></tr>
+<tr><td>prior_transactions_24h</td><td>numeric</td><td>psi</td><td>0.0101</td><td>stable</td></tr>
+<tr><td>prior_declines_24h</td><td>numeric</td><td>psi</td><td>0.0</td><td>stable</td></tr>
+<tr><td>avg_amount_30d</td><td>numeric</td><td>psi</td><td>0.011</td><td>stable</td></tr>
+<tr><td>num_cards_last_30d</td><td>numeric</td><td>psi</td><td>0.0035</td><td>stable</td></tr>
+<tr><td>ip_risk_score</td><td>numeric</td><td>psi</td><td>0.3667</td><td>drift</td></tr>
+<tr><td>merchant_category</td><td>categorical</td><td>distribution_shift</td><td>0.0411</td><td>stable</td></tr>
+<tr><td>merchant_country</td><td>categorical</td><td>distribution_shift</td><td>0.0746</td><td>stable</td></tr>
+<tr><td>customer_country</td><td>categorical</td><td>distribution_shift</td><td>0.0423</td><td>stable</td></tr>
+<tr><td>device_type</td><td>categorical</td><td>distribution_shift</td><td>0.0126</td><td>stable</td></tr>
+<tr><td>payment_method</td><td>categorical</td><td>distribution_shift</td><td>0.0089</td><td>stable</td></tr></table></body></html>

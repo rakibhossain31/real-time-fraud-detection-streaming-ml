@@ -1,0 +1,18 @@
+{
+  "transaction_id": "txn_00000001",
+  "customer_id": "cust_002009",
+  "timestamp": "2026-05-17T10:44:09.259675+00:00",
+  "amount": 287.77,
+  "merchant_category": "electronics",
+  "merchant_country": "BR",
+  "customer_country": "US",
+  "device_type": "mobile",
+  "payment_method": "card",
+  "account_age_days": 55,
+  "prior_transactions_24h": 3,
+  "prior_declines_24h": 0,
+  "avg_amount_30d": 43.31,
+  "num_cards_last_30d": 1,
+  "ip_risk_score": 0.5005,
+  "is_foreign_transaction": true
+}
